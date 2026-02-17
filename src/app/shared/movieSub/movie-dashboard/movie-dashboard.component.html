@@ -1,0 +1,12 @@
+<div class="container">
+    <div class="row">
+        <div class="col-md-6 offset-md-3 my-4">
+            <app-movie-form></app-movie-form>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-md-4 mb-3" *ngFor="let m of movieArr; ">
+            <app-movie-card [data]="m"></app-movie-card>
+        </div>
+    </div>
+</div>
